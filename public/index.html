@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐱 Sully Fishing Shrimp 🦐</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐱</text></svg>">
+</head>
+<body>
+    <div class="game-container">
+        <h1 class="game-title">🐱 Sully Fishing Shrimp 🦐</h1>
+        <p class="game-subtitle">Help Sully catch delicious shrimp with perfect timing!</p>
+        
+        <canvas id="gameCanvas" width="900" height="600"></canvas>
+        
+        <div class="controls">
+            <button class="cast-btn" id="castBtn">🎣 Cast Line</button>
+            <button class="level-btn" id="levelBtn">⚙️ Change Level</button>
+            <button class="reset-btn" id="resetBtn">🔄 Reset Game</button>
+            <button class="pause-btn" id="pauseBtn">⏸️ Pause</button>
+        </div>
+        
+        <div class="level-indicator" id="levelInfo">
+            Level: Easy | Zones: 3 | Reaction: 2000ms | Points: 1x
+        </div>
+        
+        <div class="info">
+            <div class="score-container">
+                <div class="score" id="scoreDisplay">Score: 0</div>
+                <div class="high-score" id="highScoreDisplay">High Score: 0</div>
+            </div>
+            <div class="sully-status" id="sullyStatus">🐱 Sully is ready to fish!</div>
+            <div id="gameMessage">Hold "Cast Line" button to charge power, then release to cast!</div>
+        </div>
+        
+        <div class="instructions">
+            <h3>🎯 How Sully Catches Shrimp:</h3>
+            <ul>
+                <li>🎯 <strong>HOLD</strong> "Cast Line" button or <kbd>SPACE</kbd> to charge Sully's cast power</li>
+                <li>⚡ <strong>RELEASE</strong> at the perfect moment to cast the fishing line</li>
+                <li>🎪 Aim for the <strong>★ GOLDEN ZONES ★</strong> for maximum shrimp bonus!</li>
+                <li>🦐 Different zones have different shrimp populations and difficulty levels</li>
+                <li>⏱️ Zone difficulty affects how fast you need to react to catch shrimp</li>
+                <li>🏆 Perfect cast power (70-90%) gives Sully a 1.5x fishing bonus</li>
+                <li>⚡ Lightning-fast reactions give Sully a 1.3x speed bonus</li>
+                <li>🎮 Press <kbd>R</kbd> to reset, <kbd>L</kbd> to change level, <kbd>P</kbd> to pause</li>
+            </ul>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Fishing Attempts:</span>
+                <span id="gamesPlayed">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Success Rate:</span>
+                <span id="successRate">0%</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Average Reaction:</span>
+                <span id="avgReaction">0ms</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Shrimp Caught:</span>
+                <span id="shrimpCaught">0</span>
+            </div>
+        </div>
+        
+        <div class="tips">
+            <h3>💡 Sully's Pro Fishing Tips:</h3>
+            <ul>
+                <li>🎯 Sweet spot for cast power is 70-90% (watch the white indicator!)</li>
+                <li>⭐ Golden zones give Sully 1.5x - 3x bonus shrimp points</li>
+                <li>🦐 More shrimp in a zone = more points but they're trickier to catch</li>
+                <li>⚡ Each level has different zone layouts - Sully must adapt his strategy!</li>
+                <li>🎪 Power meter oscillates - perfect timing is everything for Sully!</li>
+                <li>🌊 Watch the water depth - deeper zones have bigger shrimp!</li>
+            </ul>
+        </div>
+        
+        <div class="sully-info">
+            <h3>🐱 About Sully:</h3>
+            <p>Sully is a skilled fishing cat who loves catching fresh shrimp! He's been perfecting his fishing technique and needs your help to achieve the perfect cast. With your timing skills and Sully's fishing expertise, you can catch the most delicious shrimp in the ocean!</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "sully-fishing-shrimp",
+  "version": "1.0.0",
+  "description": "Sully the cat fishing shrimp game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
